@@ -7,7 +7,7 @@ const firebaseConfig = {
   apiKey: "AIzaSyC3Io9Oxsa72bBWtb--A3l0-S71xdZtQ4w",
   authDomain: "salone-reviews.firebaseapp.com",
   projectId: "salone-reviews",
-  storageBucket: "salone-reviews.firebasestorage.app",
+  storageBucket: "salone-reviews",
   messagingSenderId: "874012769926",
   appId: "1:874012769926:web:17259bbd689890c74a1b07",
 };
